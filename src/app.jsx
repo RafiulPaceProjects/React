@@ -23,8 +23,8 @@ function App() {
         {/* Sticky header at the top; height is 4rem (h-16) used in MainContent height calc */}
         <Header />
 
-        {/* Main region grows to fill the remaining viewport height */}
-        <div className="flex-1 relative">
+  {/* Main region: fix height to viewport minus header so children can use h-full */}
+  <div className="relative h-[calc(100vh-4rem)]">
           {/* Suspense shows a spinner while children are loading (works with React.lazy) */}
           <Suspense fallback={<LoadingSpinner size="lg" message="Loading application..." />}>
             <MainContent />

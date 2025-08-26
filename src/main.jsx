@@ -9,8 +9,6 @@ import ReactDOM from 'react-dom/client'; // Modern root API for React 18+
 // Root component of the application
 import App from './app.jsx';
 
-// Global CSS with resets, focus styles, and small utilities
-import './styles/globals.css';
 
 // Create a React root and render the App component
 // document.getElementById('root') is defined in index.html
